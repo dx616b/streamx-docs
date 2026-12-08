@@ -1,8 +1,6 @@
 # Search guide
 
-This guide covers **StreamX Library search in Stremio**. You search **StreamX's shared library of movies and series**, not a personal library that you need to create or populate. Results depend on StreamX's catalog coverage, metadata, and search services.
-
-The personalized **For you** catalog recommends titles based on your searches and opens; it does not create a separate user-owned library.
+Search the **StreamX library** in Stremio using titles, genres, years, ratings, or descriptions.
 
 ## Quick examples
 
@@ -43,7 +41,7 @@ crime drama 2015-2024
 comedy 2020- 7+
 ```
 
-Multiple genre words broaden the Library search rather than requiring every genre label. For genre-only queries, genre is a filter. With descriptive text such as `korean thriller`, inferred genres can become soft ranking signals instead of strict exclusions. Discovery's separate structured filters may behave differently.
+Multiple genre words broaden results rather than requiring every genre label. For genre-only queries, genre is a filter. With descriptive text such as `korean thriller`, inferred genres can become soft ranking signals instead of strict exclusions. Discovery's separate structured filters may behave differently.
 
 ## Release years and decades
 
@@ -89,7 +87,7 @@ dark gritty crime series
 cozy christmas movies
 ```
 
-Similarity requires the reference title to be available in StreamX's shared library and StreamX's similarity service to be available. You do not need to add the title to a personal library. Theme search uses available title, plot, keywords, genres, and credits. Mood and theme cues are ranking signals, not guaranteed factual filters.
+Similarity depends on the reference title and the similarity service being available. Theme search uses titles, plots, keywords, genres, and credits. Mood and theme cues are ranking signals, not guaranteed factual filters.
 
 Language/country cues such as `korean thriller` and `british crime` are soft signals, not hard exclusions.
 
@@ -108,7 +106,7 @@ Use the colon and following space in `AI: `. Without an LLM configuration, that 
 ## Limits and troubleshooting
 
 - Movies and series are separate catalogs. Check the right result row.
-- Results depend on StreamX's shared library and connected providers; this is not an exhaustive catalog of all released titles.
+- Not every released title is available.
 - Metadata omissions and synonyms affect actor/theme matches.
 - Full Boolean syntax and arbitrary factual constraints are not supported.
 - If results are empty, remove filters one at a time or try an exact title/IMDb ID.

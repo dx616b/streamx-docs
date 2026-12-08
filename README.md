@@ -1,6 +1,6 @@
 # StreamX — user guides and support
 
-**StreamX is a Stremio addon for discovering movies and series and finding streams.** Search StreamX's shared library—there is no personal library to create or populate. Start here for installation help, search examples, and support.
+**StreamX is a Stremio addon for discovering movies and series and finding streams.** Start here for installation help, search examples, and support.
 
 ## Get started
 
