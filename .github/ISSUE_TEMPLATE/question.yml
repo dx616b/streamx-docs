@@ -1,0 +1,19 @@
+name: Question or documentation correction
+description: Ask for help or suggest a guide correction.
+title: '[Docs / Question]: '
+body:
+  - type: markdown
+    attributes:
+      value: Never include API keys, tokens, passwords, private server details, or full personalized URLs.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question or correction
+      description: Link to the public guide section if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: What have you tried?
+      description: Include relevant versions and steps, without credentials or private addresses.

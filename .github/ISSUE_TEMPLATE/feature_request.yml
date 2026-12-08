@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest a StreamX feature or improvement.
+title: '[Feature]: '
+body:
+  - type: markdown
+    attributes:
+      value: Please keep personal credentials and server details out of public requests.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested behavior
+      description: Include an example query or workflow if useful.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
