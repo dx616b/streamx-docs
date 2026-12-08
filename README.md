@@ -1,51 +1,49 @@
-# StreamX — documentation and support
+# StreamX — user guides and support
 
-Public user guides and issue tracker for **StreamX**, a Stremio addon. This repository contains documentation and site configuration only, not the application source or its private history.
+**StreamX is a Stremio addon for discovering movies and series and finding streams.** Start here for installation help, search examples, and support.
+
+## Get started
+
+1. Get your StreamX server address from the person operating your instance.
+2. Follow the [installation guide](docs/getting-started.md) to add StreamX to Stremio.
+3. Search for a title or try one of the discovery queries below.
+
+These guides do not provide a public StreamX server. Available catalogs, search features, and streams depend on the instance you use.
+
+## Find something to watch
+
+| Looking for | Try searching |
+| --- | --- |
+| Mysteries from the 1930s | `mystery movies 1930s` |
+| A detective theme in that decade | `detective mystery movies 1930-1939` |
+| Highly rated crime series | `crime series 2015-2024 7.5+` |
+| An actor | `Michael Caine` |
+| Something similar to a favorite | `movies like The Third Man` |
+
+Ratings are minimum scores on a 0–10 scale and are **not guaranteed to be IMDb ratings**. Actor and theme matches are best-effort; similarity search needs optional server features. See the [search guide](docs/search-guide.md) for details.
 
 ## User guides
 
 - [Install in Stremio](docs/getting-started.md)
 - [Search: genres, years, actors, ratings, and recommendations](docs/search-guide.md)
-- [Debrid settings](docs/debrid.md)
+- [Debrid settings: TorBox and Real-Debrid](docs/debrid.md)
 - [Troubleshooting](docs/troubleshooting.md)
 - [Frequently asked questions](docs/faq.md)
 
-## Support and feedback
+## Get help or share feedback
 
-[Open an issue](https://github.com/dx616b/streamx-docs/issues/new/choose) to report a bug, suggest a feature, or ask a question. StreamX application issues are welcome here too.
+[Open an issue](https://github.com/dx616b/streamx-docs/issues/new/choose) to:
 
-**Never post API keys, debrid tokens, passwords, private server addresses, or complete personalized manifest/stream URLs.** See [SECURITY.md](SECURITY.md) for sensitive reports.
+- Report a StreamX bug.
+- Suggest a feature.
+- Ask a question or request a guide correction.
 
-## Documentation website
+For bugs, include your device, Stremio version, StreamX version if known, and steps to reproduce the problem. For search issues, include the query and an example title or IMDb ID.
 
-This repository is ready for **Cloudflare Pages**, but a site URL is not assumed until the project is connected. The Markdown guides above are public and readable on GitHub immediately.
+**Never post API keys, debrid tokens, passwords, private server addresses, or complete personalized manifest/stream URLs.** For sensitive security reports, follow [SECURITY.md](SECURITY.md).
 
-### Connect Cloudflare Pages
+## Help improve the guides
 
-1. In Cloudflare, open **Workers & Pages → Create application → Pages → Connect to Git** (dashboard wording may vary).
-2. Authorize GitHub access to **this repository only**, then select `dx616b/streamx-docs`.
-3. Set production branch to `main` and framework preset to **None**.
-4. Set build command to `python -m pip install -r requirements.txt && python -m mkdocs build --strict`.
-5. Set build output directory to `site` and leave the root directory at the repository root.
-6. Use the Pages v3 build system with `PYTHON_VERSION=3.12` (or an available Python 3.12 patch release). Do not configure a Workers deploy command.
-7. Deploy, then use the assigned `*.pages.dev` URL or add a custom domain.
+Corrections and clearer examples are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) to suggest a documentation change.
 
-Git integration rebuilds on pushes and can provide preview deployments for pull requests. No Cloudflare API token needs to be stored in GitHub for this setup. Review fork preview settings before enabling builds for outside contributors.
-
-### Local preview
-
-Requires Python 3.12.
-
-```bash
-python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-.venv/bin/mkdocs serve
-```
-
-Validate with `.venv/bin/mkdocs build --strict`. GitHub Actions runs the same strict build on pushes and pull requests.
-
-## Publishing boundary
-
-Edit the public guides here. Do not mirror the private application repository or copy its git history. Any future imports must be individually reviewed for secrets, internal URLs, and private documentation links. Deployment, infrastructure, and developer documentation are intentionally not included.
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for documentation and issue guidelines. Documentation is licensed under [Apache-2.0](LICENSE).
+Documentation is licensed under [Apache-2.0](LICENSE).
