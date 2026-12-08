@@ -4,11 +4,13 @@
 
 ## Get started
 
-1. Get your StreamX server address from the person operating your instance.
-2. Follow the [installation guide](docs/getting-started.md) to add StreamX to Stremio.
+**[Configure and install StreamX](https://streamx.electron.al/configure)** · **[View on Stremio Addons](https://stremio-addons.net/addons/streamx)**
+
+1. Open the [StreamX configure page](https://streamx.electron.al/configure) and enter an **install name and salt** to create your personalized install link. Reuse the same pair to keep a stable URL.
+2. Choose your catalogs and optional debrid/search settings, then install in Stremio. See the [installation guide](docs/getting-started.md) for a walkthrough.
 3. Search for a title or try one of the discovery queries below.
 
-These guides do not provide a public StreamX server. Available catalogs, search features, and streams depend on the instance you use.
+Available catalogs, search features, and streams depend on your configuration and service availability. If you use another StreamX instance, use its configure page instead.
 
 ## Find something to watch
 

@@ -1,27 +1,31 @@
 # Install StreamX in Stremio
 
-These instructions are for users of an existing StreamX server. This public repository does not include the application source or a self-hosting deployment package.
+**[Configure and install StreamX](https://streamx.electron.al/configure)** · **[StreamX on Stremio Addons](https://stremio-addons.net/addons/streamx)**
+
+Use the configure page to create your personalized Stremio install. If you use another StreamX instance, follow the same steps on that server's configure page.
 
 ## What you need
 
 - Stremio installed on your device.
-- A reachable StreamX server address from the person operating your instance.
+- Access to the [StreamX configure page](https://streamx.electron.al/configure), or another instance you trust.
 - Any personal provider credentials required by your chosen configuration.
 
 Only use a server operator you trust. Personalized configuration may contain credentials that the server processes.
 
 ## Configure and install
 
-1. Open your server's `/configure` page, for example `https://streamx.example.com/configure`. This is a placeholder, not a public StreamX service.
-2. Choose the options available on your instance. If you use debrid, see [Debrid settings](debrid.md).
-3. Use the install link provided by the configure page, or copy its generated manifest URL into Stremio's addon installation field.
-4. Confirm installation in Stremio.
-5. Search for a title and look for the StreamX catalogs or streams.
+1. Open the [StreamX configure page](https://streamx.electron.al/configure). You can also find the addon through its [Stremio Addons listing](https://stremio-addons.net/addons/streamx).
+2. Enter an **install name and salt**. Reuse the same pair when returning to keep a stable personalized URL. Keep the salt private; it does not appear in the install URL.
+3. If you enable **For you**, review the watched and searched lists used for personalized picks.
+4. Choose your movie/series catalogs and search options. Basic search does not need an LLM; optional AI search requires a provider/key.
+5. Optionally add TorBox or Real-Debrid for HTTP streams. Magnet/torrent links can work without a debrid token. See [Debrid settings](debrid.md).
+6. Continue to **Install** and use the generated Stremio install link, or copy its manifest URL into Stremio's addon installation field. A bare server URL is not a substitute for the personalized link.
+7. Confirm installation in Stremio, then search for a title and look for the StreamX catalogs or streams.
 
 Stremio's menu names and custom-addon installation options differ across desktop, mobile, web, and TV clients. If your device cannot install a custom addon directly, use a supported client signed into the same Stremio account and let the addon list sync.
 
 !!! warning "Keep personalized URLs private"
-    A generated manifest URL can contain encoded personal configuration. Encoding is not encryption. Do not post the URL in issues, screenshots, or chat.
+    Treat your generated manifest URL as a private access link. Do not post it, your salt, or provider credentials in issues, screenshots, or chat.
 
 ## Reachability
 

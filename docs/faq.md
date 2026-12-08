@@ -4,9 +4,11 @@
 
 No. This is the public documentation and support repository. It intentionally contains no application source, internal deployment guides, or private git history. You can report application issues here without access to the code.
 
-## Is there a public StreamX server included?
+## Where can I install StreamX?
 
-No server address or hosted service is provided by these docs. Obtain your instance address from its operator. Examples using `streamx.example.com` are placeholders.
+Open the [StreamX configure page](https://streamx.electron.al/configure), or find [StreamX on Stremio Addons](https://stremio-addons.net/addons/streamx). Enter an install name and salt, choose your options, then install the generated link in Stremio. The [installation guide](getting-started.md) walks through the steps.
+
+If you use another StreamX instance, use the configure page supplied by its operator.
 
 ## Can I filter by genre, decade, and rating?
 
