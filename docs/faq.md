@@ -10,6 +10,12 @@ Open the [StreamX configure page](https://streamx.electron.al/configure), or fin
 
 If you use another StreamX instance, use the configure page supplied by its operator.
 
+## Do I need my own movie or series library?
+
+No. Search uses **StreamX's shared library**. You do not need to create, import, or populate a personal library.
+
+Your install name and salt keep your personalized install link stable. The optional **For you** catalog uses your searches and opens to recommend titles; it is not a separate user-owned library.
+
 ## Can I filter by genre, decade, and rating?
 
 Yes. For example, `crime series 2015-2024 7.5+` combines those cues. See the [Search guide](search-guide.md) for syntax and the distinction between strict filters and soft ranking signals.

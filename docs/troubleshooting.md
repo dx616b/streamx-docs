@@ -14,15 +14,15 @@
 2. Try a known exact title or IMDb ID.
 3. Remove year, genre, and rating filters one at a time.
 4. Check the [Search guide](search-guide.md) for supported syntax.
-5. Ask the server operator whether the library has been populated and whether live providers are configured.
+5. The title may be missing from StreamX's shared library or connected providers. You do not need to populate a personal library. If a known title is missing, report its name/year or IMDb ID through the [issue tracker](https://github.com/dx616b/streamx-docs/issues/new/choose).
 
 Actor, language, theme, and mood search depend on metadata coverage. They are not strict database filters.
 
 ## AI or similarity search does not work
 
 - `AI: ` needs a configured LLM provider/key for LLM interpretation. Without it, normal search still runs.
-- Similarity queries such as `movies like Inception` require the seed title in the library and the embedding service enabled on the server.
-- Ask the server operator which optional search features are available.
+- Similarity queries such as `movies like Inception` need the reference title in StreamX's shared library and StreamX's similarity service to be available. You do not need a personal library.
+- If ordinary search works but similarity repeatedly fails, report the query through the [issue tracker](https://github.com/dx616b/streamx-docs/issues/new/choose).
 
 ## A title appears, but there are no playable streams
 

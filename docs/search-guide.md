@@ -1,6 +1,8 @@
 # Search guide
 
-This guide covers **StreamX Library search in Stremio**. The Web UI's Discovery tab has separate filters. Search availability depends on your server's library, metadata, configured live providers, and optional search services.
+This guide covers **StreamX Library search in Stremio**. You search **StreamX's shared library of movies and series**, not a personal library that you need to create or populate. Results depend on StreamX's catalog coverage, metadata, and search services.
+
+The personalized **For you** catalog recommends titles based on your searches and opens; it does not create a separate user-owned library.
 
 ## Quick examples
 
@@ -87,7 +89,7 @@ dark gritty crime series
 cozy christmas movies
 ```
 
-Similarity requires the seed title in the library and the embedding service. Theme search uses available title, plot, keywords, genres, and credits; full-text search can still work without vectors. Mood and theme cues are ranking signals, not guaranteed factual filters.
+Similarity requires the reference title to be available in StreamX's shared library and StreamX's similarity service to be available. You do not need to add the title to a personal library. Theme search uses available title, plot, keywords, genres, and credits. Mood and theme cues are ranking signals, not guaranteed factual filters.
 
 Language/country cues such as `korean thriller` and `british crime` are soft signals, not hard exclusions.
 
@@ -106,7 +108,7 @@ Use the colon and following space in `AI: `. Without an LLM configuration, that 
 ## Limits and troubleshooting
 
 - Movies and series are separate catalogs. Check the right result row.
-- Results depend on the library and configured live providers; this is not an exhaustive catalog of all released titles.
+- Results depend on StreamX's shared library and connected providers; this is not an exhaustive catalog of all released titles.
 - Metadata omissions and synonyms affect actor/theme matches.
 - Full Boolean syntax and arbitrary factual constraints are not supported.
 - If results are empty, remove filters one at a time or try an exact title/IMDb ID.
